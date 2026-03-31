@@ -1,0 +1,12 @@
+cache
+input
+output
+reformat
+.env
+*.swp
+*.pem
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.env
